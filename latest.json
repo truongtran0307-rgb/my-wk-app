@@ -1,0 +1,11 @@
+{
+  "version": "0.5.32",
+  "notes": "• Bản mới giờ lấy từ trang tải công khai của My WK (truongtran0307-rgb.github.io/my-wk-app), nơi ai cũng tải được app. Trang chỉ có app đã ký và mã hoá, không có mã nguồn.\n• Trang tải có hướng dẫn mở app lần đầu (Cài đặt hệ thống → Quyền riêng tư & Bảo mật → Vẫn mở) và cài Claude Code.",
+  "pub_date": "2026-12-15T16:42:44.744Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRU3RiQm81eHF4N214U2JCOGhRK3dMUkVaeGpyZW1McHcrZ1hxT3pBOENpd1FiTVpIZU5GNzNUSnNHNTZkMjU5bGxVMUk5Ny93aExpZjdSbWxxTXNDY3hrRnp2RnBCSFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUyOTY0CWZpbGU6TXkgV0suYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zMgpRLzRBMkpIeXRRYUhGS3lMcW1BUGdvamdNY1c5UkpmQVdDaDcvT244RXZHY215L1p1KzBqY3c2RVI5blNHL2VzSlVYVjN6dzNFeTRLZlRkY1BlZTZCdz09Cg==",
+      "url": "https://truongtran0307-rgb.github.io/my-wk-app/My-WK-0.5.32-darwin-aarch64-8e77d53d.app.tar.gz"
+    }
+  }
+}

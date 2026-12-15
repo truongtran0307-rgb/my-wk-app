@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My WK cho Mac</title>
+<meta name="description" content="My WK: Claude, tệp, email và tin nhắn của bạn trong một cửa sổ trên Mac.">
+<link rel="icon" href="icon.png">
+<style>
+:root{--bg:#101114;--pane:#17191d;--elev:#1e2024;--line:#ffffff18;--ink:#eeeeef;--ink2:#b9bcc3;--dim:#8a8e97;--acc:#7aa2ff;--ok:#3fb27f;--warn:#e0a030}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc)}
+.wrap{max-width:880px;margin:0 auto;padding:28px 24px 72px}
+header{display:flex;align-items:center;gap:12px}
+header img{width:36px;height:36px;border-radius:9px}
+header b{font-size:17px;letter-spacing:-.01em}
+.lang{margin-left:auto;display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--dim);font:inherit;font-size:13px;padding:5px 11px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--elev);color:var(--ink)}
+.hero{padding:72px 0 40px}
+h1{font:650 46px/1.08 -apple-system,BlinkMacSystemFont,"SF Pro Display",sans-serif;letter-spacing:-.025em;margin:0 0 16px;max-width:15ch}
+.lede{color:var(--ink2);font-size:19px;max-width:56ch;margin:0 0 32px}
+.dl{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#111;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:11px}
+.dl:hover{background:#fff}
+.dl:focus-visible,.lang button:focus-visible,.copy:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.meta{color:var(--dim);font-size:14px;margin-top:14px}
+h2{font-size:22px;letter-spacing:-.01em;margin:56px 0 6px}
+.sub{color:var(--dim);margin:0 0 22px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+ol.steps li{display:grid;grid-template-columns:32px 1fr;gap:14px;background:var(--pane);border:1px solid var(--line);border-radius:12px;padding:18px}
+.n{width:28px;height:28px;border-radius:50%;background:var(--elev);display:grid;place-items:center;font-size:14px;font-weight:600;color:var(--ink2)}
+ol.steps h3{margin:2px 0 6px;font-size:16px}
+ol.steps p{margin:0;color:var(--ink2)}
+/* the bit of System Settings people have to find: Privacy & Security, "Open Anyway" */
+.panel{margin-top:14px;border:1px solid var(--line);border-radius:10px;background:#1b1d21;overflow:hidden;max-width:520px}
+.panel .bar{display:flex;gap:6px;padding:9px 12px;border-bottom:1px solid var(--line)}
+.panel .bar i{width:10px;height:10px;border-radius:50%;background:#3a3c41}
+.panel .body{padding:14px 16px;font-size:13.5px;color:var(--ink2)}
+.panel .row{display:flex;align-items:center;gap:12px;margin-top:8px}
+.panel .row span{flex:1}
+.panel .btn{border:1px solid #ffffff30;border-radius:6px;padding:3px 12px;color:var(--ink);background:#2a2c31;white-space:nowrap;box-shadow:0 0 0 3px #7aa2ff55}
+code,.cmd{font:13.5px ui-monospace,SFMono-Regular,Menlo,monospace}
+.cmd{display:flex;align-items:center;gap:10px;background:#0b0c0e;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-top:10px;overflow-x:auto}
+.cmd code{flex:1;white-space:nowrap;color:var(--ink)}
+.copy{background:var(--elev);border:1px solid var(--line);color:var(--ink2);border-radius:6px;font:inherit;font-size:12px;padding:3px 9px;cursor:pointer}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.facts div{background:var(--pane);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.facts b{display:block;margin-bottom:4px}
+.facts p{margin:0;color:var(--ink2);font-size:15px}
+footer{margin-top:64px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);padding-top:20px}
+[data-en]{display:none}
+html[lang=en] [data-vi]{display:none}
+html[lang=en] [data-en]{display:revert}
+@media (max-width:560px){h1{font-size:34px}.hero{padding:48px 0 28px}}
+@media (prefers-reduced-motion:no-preference){.dl{transition:background .15s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="icon.png" alt="">
+    <b>My WK</b>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="vi">Tiếng Việt</button>
+      <button type="button" data-set="en">English</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1><span data-vi>Claude, tệp, email và tin nhắn trong một cửa sổ.</span><span data-en>Claude, your files, email and messages in one window.</span></h1>
+    <p class="lede"><span data-vi>My WK là app Mac để giao việc cho Claude ngay trong thư mục dự án của bạn: soạn tài liệu, đọc thư Gmail, gom việc từ Zalo, dựng luồng việc trên Bảng. Việc nào cần Claude làm là do bạn chọn.</span><span data-en>My WK is a Mac app for giving Claude work right inside your project folders: write documents, read Gmail, gather tasks from Zalo, lay out workflows on the Board. You choose what Claude works on.</span></p>
+    <a class="dl" href="My-WK-mac.dmg" download><span data-vi>Tải My WK cho Mac</span><span data-en>Download My WK for Mac</span></a>
+    <div class="meta"><span data-vi>Phiên bản</span><span data-en>Version</span> <span id="ver">—</span> · <span data-vi>Mac chip Apple (M1 trở lên)</span><span data-en>Mac with Apple silicon (M1 or later)</span></div>
+  </section>
+
+  <h2><span data-vi>Cài đặt</span><span data-en>Install</span></h2>
+  <p class="sub"><span data-vi>My WK chưa đăng ký với Apple, nên lần mở đầu tiên macOS sẽ chặn. Làm một lần theo các bước dưới là xong.</span><span data-en>My WK isn't registered with Apple yet, so macOS blocks it the first time. Do the steps below once and you're set.</span></p>
+  <ol class="steps">
+    <li><span class="n">1</span><div>
+      <h3><span data-vi>Kéo vào Applications</span><span data-en>Drag it to Applications</span></h3>
+      <p><span data-vi>Mở tệp My-WK-mac.dmg vừa tải, kéo biểu tượng My WK vào thư mục Applications.</span><span data-en>Open the My-WK-mac.dmg you downloaded and drag the My WK icon onto the Applications folder.</span></p>
+    </div></li>
+    <li><span class="n">2</span><div>
+      <h3><span data-vi>Mở lần đầu</span><span data-en>Open it the first time</span></h3>
+      <p><span data-vi>Mở My WK trong Applications. macOS báo không mở được vì không xác minh được nhà phát triển: bấm <b>Xong</b> (đừng bấm Chuyển vào Thùng rác).</span><span data-en>Open My WK from Applications. macOS says it can't be opened because the developer can't be verified: click <b>Done</b> (not Move to Trash).</span></p>
+    </div></li>
+    <li><span class="n">3</span><div>
+      <h3><span data-vi>Cho phép trong Quyền riêng tư &amp; Bảo mật</span><span data-en>Allow it in Privacy &amp; Security</span></h3>
+      <p><span data-vi>Mở <b>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật</b>, kéo xuống mục Bảo mật, bấm <b>Vẫn mở</b> cạnh dòng nhắc tới My WK, rồi nhập mật khẩu máy. Từ lần sau My WK mở bình thường.</span><span data-en>Open <b>System Settings → Privacy &amp; Security</b>, scroll to Security, click <b>Open Anyway</b> next to the line about My WK, then enter your Mac password. From then on My WK opens normally.</span></p>
+      <div class="panel" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div><div class="body">
+        <span data-vi>Bảo mật</span><span data-en>Security</span>
+        <div class="row"><span data-vi>“My WK” đã bị chặn để bảo vệ máy Mac của bạn.</span><span data-en>“My WK” was blocked to protect your Mac.</span><b class="btn"><span data-vi>Vẫn mở</span><span data-en>Open Anyway</span></b></div>
+      </div></div>
+      <p style="margin-top:12px"><span data-vi>Không thấy nút đó? Mở Terminal, dán lệnh này rồi mở lại My WK:</span><span data-en>Don't see that button? Open Terminal, paste this command, then open My WK again:</span></p>
+      <div class="cmd"><code id="xattr">xattr -dr com.apple.quarantine "/Applications/My WK.app"</code><button type="button" class="copy" data-copy="xattr"><span data-vi>Chép</span><span data-en>Copy</span></button></div>
+    </div></li>
+    <li><span class="n">4</span><div>
+      <h3><span data-vi>Cài Claude Code</span><span data-en>Install Claude Code</span></h3>
+      <p><span data-vi>My WK chạy Claude qua Claude Code, dùng gói Claude Pro hoặc Max bạn đang có (không tính phí theo token). Chưa có thì My WK sẽ chỉ cách; hoặc chạy lệnh này trong Terminal rồi gõ <code>claude</code> một lần để đăng nhập:</span><span data-en>My WK runs Claude through Claude Code, on the Claude Pro or Max plan you already have (no per-token billing). If it's missing, My WK shows you how; or run this in Terminal, then type <code>claude</code> once to sign in:</span></p>
+      <div class="cmd"><code id="cc">curl -fsSL https://claude.ai/install.sh | bash</code><button type="button" class="copy" data-copy="cc"><span data-vi>Chép</span><span data-en>Copy</span></button></div>
+    </div></li>
+  </ol>
+
+  <h2><span data-vi>Nên biết</span><span data-en>Good to know</span></h2>
+  <div class="facts">
+    <div><b><span data-vi>Tự cập nhật</span><span data-en>Updates itself</span></b><p><span data-vi>Có bản mới thì thanh dưới của app hiện “Có bản mới”. Bấm là cài, chat đang chạy vẫn giữ nguyên. Mỗi bản đều được ký; app không cài bản sai chữ ký.</span><span data-en>When there's a new version, the app's status bar shows “New version”. Click it to install; running chats stay as they are. Every version is signed, and the app never installs one with the wrong signature.</span></p></div>
+    <div><b><span data-vi>Dữ liệu ở trên máy bạn</span><span data-en>Your data stays on your Mac</span></b><p><span data-vi>Cài đặt, tin nhắn và thư lưu trong máy. Gmail chỉ đọc, dùng mật khẩu ứng dụng được mã hoá.</span><span data-en>Settings, messages and mail are stored on your Mac. Gmail is read-only, with an encrypted app password.</span></p></div>
+    <div><b><span data-vi>Zalo tắt sẵn</span><span data-en>Zalo is off by default</span></b><p><span data-vi>Zalo nối theo cách không chính thức và có thể bị khoá tài khoản; app hỏi bạn đồng ý trước khi bật. My WK không bao giờ tự gửi tin.</span><span data-en>Zalo connects in an unofficial way and accounts may be locked; the app asks for your consent before turning it on. My WK never sends messages by itself.</span></p></div>
+    <div><b><span data-vi>Tiếng Việt và tiếng Anh</span><span data-en>Vietnamese and English</span></b><p><span data-vi>Đổi ở Cài đặt → Ngôn ngữ.</span><span data-en>Switch in Settings → Language.</span></p></div>
+  </div>
+
+  <footer><span data-vi>My WK dùng Claude của Anthropic qua Claude Code nhưng không phải sản phẩm của Anthropic.</span><span data-en>My WK uses Anthropic's Claude through Claude Code but isn't an Anthropic product.</span></footer>
+</div>
+<script>
+(function () {
+  var root = document.documentElement
+  var saved = null
+  try { saved = localStorage.getItem('lang') } catch (e) {}
+  function set(l) {
+    root.lang = l
+    document.title = l === 'en' ? 'My WK for Mac' : 'My WK cho Mac'
+    document.querySelectorAll('[data-set]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.set === l)) })
+    try { localStorage.setItem('lang', l) } catch (e) {}
+  }
+  set(saved || (/^vi/i.test(navigator.language) ? 'vi' : 'en'))
+  document.querySelectorAll('[data-set]').forEach(function (b) { b.onclick = function () { set(b.dataset.set) } })
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.onclick = function () {
+      navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent).then(function () {
+        b.firstChild.textContent = 'Đã chép'; b.lastChild.textContent = 'Copied'
+        setTimeout(function () { b.firstChild.textContent = 'Chép'; b.lastChild.textContent = 'Copy' }, 1500)
+      })
+    }
+  })
+  fetch('version.txt', { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : '' }).then(function (v) { if (v.trim()) document.getElementById('ver').textContent = v.trim() })
+})()
+</script>
+</body>
+</html>
