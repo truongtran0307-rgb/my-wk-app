@@ -1,11 +1,15 @@
 {
-  "version": "0.5.33",
-  "notes": "• Bản đầu tiên app tự tải từ trang công khai thay vì iCloud.",
-  "pub_date": "2026-12-15T16:46:00.727Z",
+  "version": "1.0.0",
+  "notes": "• My WK 1.0: Claude, tệp, email và tin nhắn của bạn trong một cửa sổ, cho Mac và Windows.\n• Đang cho người quen dùng thử: app cần key kích hoạt theo từng máy (gửi Mã máy cho người đã gửi app để nhận key).",
+  "pub_date": "2026-12-16T03:57:41.016Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRU3RiQm81eHF4N3VDcFdoZEN1aXhlUnljMys5Z053MnNhWENaQ0s5U3d1QjRIMHoyRWd6c0E0cVU1OFJIUHJINzRlRUxHMnowV3NzU3dZMU5vNTVKUnhEWm9pcEFVZ2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUzMTYwCWZpbGU6TXkgV0suYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zMwo4Z3J4bnRRbkFTaUdPRm9VeWEwSThnWFZVNVhuajFzekZxMzAxVWsvTUpEM2pqVmc2RFRJQURMd0RUSjdkV280VlNVNVZ0T0lrYlA3Rlg4SkI5NDlBdz09Cg==",
-      "url": "https://truongtran0307-rgb.github.io/my-wk-app/My-WK-0.5.33-darwin-aarch64-1d851d79.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRU3RiQm81eHF4N3Jqa2ttZ0dKV1YyMFZqeWpYTHJENXZqVEtVS3V2dUxTY1hPWndRU0FYVytlMmJ2Y01DNVo4SHBLN2YrbklSWlRRa05NRGhiZFFRbXNuZXhjUDJhZndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzkxOTk0CWZpbGU6TXkgV0suYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wCklGdWl2U2g2b3ZwSWJnVVU1WGt5dnluQ3JPRWU2cEJpZXpHTlRPYVB0STdmSlA2b3lpWnpJMk9aR3dYVW84dU9oZ2NycFY2d08xNUlRNEF6UERGV0FBPT0K",
+      "url": "https://truongtran0307-rgb.github.io/my-wk-app/My-WK-1.0.0-darwin-aarch64-308feaa4.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRU3RiQm81eHF4N3VIZE05ZUV2RUJDVDhHSDVzMXF4bjRVa1k2bjl6TGxRY05xTnlEVllsNVlnSFZyOEtJMnRsZkpPMXM5TDRDRnQvR1kzZXUxdGp4WWU0TEl0amtKK0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzkzNDYwCWZpbGU6TXkgV0tfMS4wLjBfeDY0LXNldHVwLmV4ZQpPQnJHMG54UHRVMVNrL3ZBZUlST3hyRzdmTmR6L1p4ai8ycHlOOEZReVcwOTFrVVlmcnVmSDE0MjFBVmthVlAwbDBUNm9mRnM3cjdWV3o2cGphVmpBZz09Cg==",
+      "url": "https://truongtran0307-rgb.github.io/my-wk-app/My-WK-1.0.0-windows-x86_64-b44251c7.exe"
     }
   }
 }
