@@ -113,6 +113,14 @@ html[lang=en] [data-en]{display:revert}
       <div class="cmd"><code id="xattr">xattr -dr com.apple.quarantine "/Applications/My WK.app"</code><button type="button" class="copy" data-copy="xattr"><span data-vi>Chép</span><span data-en>Copy</span></button></div>
     </div></li>
     <li><span class="n">4</span><div>
+      <h3><span data-vi>Kích hoạt bằng key</span><span data-en>Activate with a key</span></h3>
+      <p><span data-vi>My WK đang cho người quen dùng thử nên mỗi máy cần một key riêng. Lần đầu mở, app hiện <b>Mã máy</b>: bấm <b>Chép</b>, gửi mã đó cho người đã gửi app cho bạn. Nhận key (bắt đầu bằng <code>MYWK-</code>) thì dán vào ô và bấm <b>Kích hoạt</b>. Key chỉ dùng được trên đúng máy đó.</span><span data-en>My WK is being tried by friends first, so each computer needs its own key. The first time it opens, the app shows a <b>computer code</b>: click <b>Copy</b> and send it to whoever sent you the app. When you get the key (it starts with <code>MYWK-</code>), paste it in and click <b>Activate</b>. A key works only on that computer.</span></p>
+      <div class="panel" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div><div class="body">
+        <span data-vi>Mã máy</span><span data-en>Computer code</span>
+        <div class="row"><span translate="no">A1B2-C3D4-E5F6-0789</span><b class="btn"><span data-vi>Kích hoạt</span><span data-en>Activate</span></b></div>
+      </div></div>
+    </div></li>
+    <li><span class="n">5</span><div>
       <h3><span data-vi>Cài Claude Code</span><span data-en>Install Claude Code</span></h3>
       <p><span data-vi>My WK chạy Claude qua Claude Code, dùng gói Claude Pro hoặc Max bạn đang có (không tính phí theo token). Chưa có thì My WK sẽ chỉ cách; hoặc chạy lệnh này trong Terminal rồi gõ <code>claude</code> một lần để đăng nhập:</span><span data-en>My WK runs Claude through Claude Code, on the Claude Pro or Max plan you already have (no per-token billing). If it's missing, My WK shows you how; or run this in Terminal, then type <code>claude</code> once to sign in:</span></p>
       <div class="cmd"><code id="cc">curl -fsSL https://claude.ai/install.sh | bash</code><button type="button" class="copy" data-copy="cc"><span data-vi>Chép</span><span data-en>Copy</span></button></div>
@@ -132,6 +140,14 @@ html[lang=en] [data-en]{display:revert}
       <p><span data-vi>Bộ cài chỉ cài cho tài khoản của bạn, không cần quyền quản trị. Máy thiếu Microsoft Edge WebView2 thì bộ cài tự tải về. My WK có trong menu Start.</span><span data-en>The installer installs for your account only, no admin rights needed. If the PC lacks Microsoft Edge WebView2, the installer fetches it. My WK is in the Start menu.</span></p>
     </div></li>
     <li><span class="n">3</span><div>
+      <h3><span data-vi>Kích hoạt bằng key</span><span data-en>Activate with a key</span></h3>
+      <p><span data-vi>My WK đang cho người quen dùng thử nên mỗi máy cần một key riêng. Lần đầu mở, app hiện <b>Mã máy</b>: bấm <b>Chép</b>, gửi mã đó cho người đã gửi app cho bạn. Nhận key (bắt đầu bằng <code>MYWK-</code>) thì dán vào ô và bấm <b>Kích hoạt</b>. Key chỉ dùng được trên đúng máy đó.</span><span data-en>My WK is being tried by friends first, so each computer needs its own key. The first time it opens, the app shows a <b>computer code</b>: click <b>Copy</b> and send it to whoever sent you the app. When you get the key (it starts with <code>MYWK-</code>), paste it in and click <b>Activate</b>. A key works only on that computer.</span></p>
+      <div class="panel" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div><div class="body">
+        <span data-vi>Mã máy</span><span data-en>Computer code</span>
+        <div class="row"><span translate="no">A1B2-C3D4-E5F6-0789</span><b class="btn"><span data-vi>Kích hoạt</span><span data-en>Activate</span></b></div>
+      </div></div>
+    </div></li>
+    <li><span class="n">4</span><div>
       <h3><span data-vi>Cài Git và Claude Code</span><span data-en>Install Git and Claude Code</span></h3>
       <p><span data-vi>Claude Code trên Windows cần <a href="https://git-scm.com/downloads/win" rel="noopener">Git for Windows</a>. Cài Git xong, mở PowerShell, dán lệnh này rồi gõ <code>claude</code> một lần để đăng nhập gói Claude Pro hoặc Max:</span><span data-en>Claude Code on Windows needs <a href="https://git-scm.com/downloads/win" rel="noopener">Git for Windows</a>. With Git installed, open PowerShell, paste this, then type <code>claude</code> once to sign in with your Claude Pro or Max plan:</span></p>
       <div class="cmd"><code id="ccw">irm https://claude.ai/install.ps1 | iex</code><button type="button" class="copy" data-copy="ccw"><span data-vi>Chép</span><span data-en>Copy</span></button></div>
