@@ -1,15 +1,15 @@
 {
-  "version": "1.0.2",
-  "notes": "My WK 1.0.2",
-  "pub_date": "2026-12-16T07:58:32.163Z",
+  "version": "1.0.0",
+  "notes": "• My WK 1.0: Claude, tệp, email và tin nhắn của bạn trong một cửa sổ, cho Mac và Windows.\n• Đang cho người quen dùng thử: app cần key kích hoạt theo từng máy (gửi Mã máy cho người đã gửi app để nhận key).",
+  "pub_date": "2026-12-16T09:49:14.148Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRU3RiQm81eHF4N2ptakJ2cHJKUngzTU4wNWo1a3dTcDMxT3hqdzhRbXQrc3A1T013Nm9xME9yRTNORWJIL2d3dzFEMU9GcEpBT1BvVXQrNnpsc0ZmUjdyQUlGQkdOdWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA3NzM0CWZpbGU6TXkgV0suYXBwLnRhci5negl2ZXJzaW9uOjEuMC4yCnZUNTJmVUgyWmRXUkNiYXRaQUpYUzZJajQ0OElYdm55eVkzbGpOcTk0czBnYjZPY3pGVk0va0NRdzFjRGI1NGNtN3NYNmZTUEF5c3BsR29WSE5Ka0RRPT0K",
-      "url": "https://truongtran0307-rgb.github.io/my-wk-app/My-WK-1.0.2-darwin-aarch64-a62576c6.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRU3RiQm81eHF4N245Yjg4WHpDdEVuU2taM05HS1UrM2VZbERpdEZWa1NHM0dZbjQxWGYvQTdUcFk5bVpLeDRUOXE2aHB3ZG9kOWt0ektYb1BJaHFEa0t5Ty9KY1pUMWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE0MjQ4CWZpbGU6TXkgV0suYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wCjFSSWpXMlBCdXdUTWwwRzlyeUxBZ3V5V1cwTjBZbklvWFBlNkZkc0loTXpsWENjalNLRTdLSWZDaEIvMlVJdU5lWGhOZDVWK3NONUlCemhsTUR2cUF3PT0K",
+      "url": "https://truongtran0307-rgb.github.io/my-wk-app/My-WK-1.0.0-darwin-aarch64-06832dde.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRU3RiQm81eHF4N2k2V2JhQWp1akltNTQzMlFXd2tnTVZ4ODZhVndDRGVTb29RYmdlMzZBWjZVbmRUR0QzWENnclByRmJYNHJZN29zem04WDlOTUZvS253ekd2NWZOZVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA3OTEyCWZpbGU6TXkgV0tfMS4wLjJfeDY0LXNldHVwLmV4ZQplUU1VQU9PNzB5bWplTGZMOVFLd1YxZDdhUDkxc2xYYlgrdGtUcXRWcktUekxrUWV0UGVtbHoyVURndFpiUXR4dURBTC9IU3VkSjdpa21Ga1dwc2xDdz09Cg==",
-      "url": "https://truongtran0307-rgb.github.io/my-wk-app/My-WK-1.0.2-windows-x86_64-448a0675.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRU3RiQm81eHF4N3U0MTF2b3RxWHpGU2d6c0xrRy80QVk5RGxHTVVkQkNGUEVxcERDOWtIUTB0aGtNeENESUtONWdWSUFZUzFvMGVkNHNjR3dkUndweUUxdS9jYXJFeWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE0NTU0CWZpbGU6TXkgV0tfMS4wLjBfeDY0LXNldHVwLmV4ZQpQUTA0K05pUllGcExDZEZLVmY4ajE4Z2kyYUNkS3JjN3h6bXhDZDN2U04wQkpPdlNkMkp3V3hheDBpbnRGellRQzQrNlFDNDZpRktRZXgzWWRGS0VDZz09Cg==",
+      "url": "https://truongtran0307-rgb.github.io/my-wk-app/My-WK-1.0.0-windows-x86_64-050a2f57.exe"
     }
   }
 }
