@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My WK</title>
-<meta name="description" content="My WK: Claude, tệp, email và tin nhắn của bạn trong một cửa sổ trên Mac và Windows.">
+<meta name="description" content="My WK: AI, tệp, email và tin nhắn của bạn trong một cửa sổ trên Mac và Windows.">
 <link rel="icon" href="icon.png">
 <style>
 :root{--bg:#101114;--pane:#17191d;--elev:#1e2024;--line:#ffffff18;--ink:#eeeeef;--ink2:#b9bcc3;--dim:#8a8e97;--acc:#7aa2ff;--ok:#3fb27f;--warn:#e0a030}
@@ -78,17 +78,17 @@ html[lang=en] [data-en]{display:revert}
   </header>
 
   <section class="hero">
-    <h1><span data-vi>Claude, tệp, email và tin nhắn trong một cửa sổ.</span><span data-en>Claude, your files, email and messages in one window.</span></h1>
-    <p class="lede"><span data-vi>My WK là app cho Mac và Windows để giao việc cho Claude ngay trong thư mục dự án của bạn: soạn tài liệu, đọc thư Gmail, gom việc từ Zalo, dựng luồng việc trên Bảng. Việc nào cần Claude làm là do bạn chọn.</span><span data-en>My WK is a Mac and Windows app for giving Claude work right inside your project folders: write documents, read Gmail, gather tasks from Zalo, lay out workflows on the Board. You choose what Claude works on.</span></p>
+    <h1><span data-vi>Chat với AI, quản lý tệp và theo dõi công việc.</span><span data-en>AI chats, files and tasks in one window.</span></h1>
+    <p class="lede"><span data-vi>Làm việc ngay trong thư mục dự án, đọc Gmail, gom việc từ Zalo và lên kế hoạch trên Bảng. Bạn có thể chọn Claude Code, Codex, Gemini hoặc GitHub Copilot cho từng cuộc trò chuyện.</span><span data-en>Work in your project folder, read Gmail, collect tasks from Zalo and plan on the Board. Choose Claude Code, Codex, Gemini or GitHub Copilot for each chat.</span></p>
     <div class="dls">
-      <a class="dl" id="dl-mac" href="My-WK-mac.dmg" download><span data-vi>Tải cho Mac</span><span data-en>Download for Mac</span></a>
-      <a class="dl" id="dl-win" href="#" download hidden><span data-vi>Tải cho Windows</span><span data-en>Download for Windows</span></a>
+      <a class="dl" id="dl-mac" href="My-WK-1.0.0-mac-cbe44318.dmg" download><span data-vi>Tải cho Mac</span><span data-en>Download for Mac</span></a>
+      <a class="dl" id="dl-win" href="My-WK-1.0.0-windows-x86_64-4efe355f.exe" download><span data-vi>Tải cho Windows</span><span data-en>Download for Windows</span></a>
     </div>
-    <div class="meta"><span data-vi>Phiên bản</span><span data-en>Version</span> <span id="ver">—</span> · <span data-vi>Mac chip Apple (M1 trở lên) hoặc Windows 10/11 64-bit</span><span data-en>Mac with Apple silicon (M1 or later) or 64-bit Windows 10/11</span></div>
+    <div class="meta"><span data-vi>Phiên bản</span><span data-en>Version</span> <span id="ver">1.0.0</span> · <span data-vi>Mac chip Apple (M1 trở lên) hoặc Windows 10/11 x64</span><span data-en>Mac with Apple silicon (M1 or later) or Windows 10/11 x64</span><br><span data-vi>Bản dùng thử. Mỗi máy cần một key riêng. Sau khi mở app, gửi Mã máy cho người đã gửi bạn đường dẫn này.</span><span data-en>Test release. Each device needs its own key. Open the app and send your computer code to the person who shared this link.</span></div>
   </section>
 
   <h2><span data-vi>Cài đặt</span><span data-en>Install</span></h2>
-  <p class="sub"><span data-vi>My WK chưa đăng ký với Apple hay Microsoft, nên lần đầu máy sẽ cảnh báo. Làm một lần theo các bước dưới là xong.</span><span data-en>My WK isn't registered with Apple or Microsoft yet, so your computer warns you the first time. Do the steps below once and you're set.</span></p>
+  <p class="sub"><span data-vi>Bản Mac chỉ được ký nội bộ. macOS có thể chặn khi mở lần đầu. Windows cũng có thể cảnh báo về nhà phát hành. Chỉ tiếp tục nếu bạn tin tưởng nguồn tải.</span><span data-en>The Mac app is signed locally and macOS may block it. Windows may also show a publisher warning. Only proceed if you trust the source.</span></p>
   <div class="os" role="group" aria-label="OS">
     <button type="button" data-setos="mac">Mac</button>
     <button type="button" data-setos="win">Windows</button>
@@ -96,7 +96,7 @@ html[lang=en] [data-en]{display:revert}
   <ol class="steps" data-on="mac">
     <li><span class="n">1</span><div>
       <h3><span data-vi>Kéo vào Applications</span><span data-en>Drag it to Applications</span></h3>
-      <p><span data-vi>Mở tệp My-WK-mac.dmg vừa tải, kéo biểu tượng My WK vào thư mục Applications.</span><span data-en>Open the My-WK-mac.dmg you downloaded and drag the My WK icon onto the Applications folder.</span></p>
+      <p><span data-vi>Mở tệp .dmg vừa tải, kéo biểu tượng My WK vào thư mục Applications.</span><span data-en>Open the .dmg you downloaded and drag the My WK icon onto the Applications folder.</span></p>
     </div></li>
     <li><span class="n">2</span><div>
       <h3><span data-vi>Mở lần đầu</span><span data-en>Open it the first time</span></h3>
@@ -109,8 +109,8 @@ html[lang=en] [data-en]{display:revert}
         <span data-vi>Bảo mật</span><span data-en>Security</span>
         <div class="row"><span data-vi>“My WK” đã bị chặn để bảo vệ máy Mac của bạn.</span><span data-en>“My WK” was blocked to protect your Mac.</span><b class="btn"><span data-vi>Vẫn mở</span><span data-en>Open Anyway</span></b></div>
       </div></div>
-      <p style="margin-top:12px"><span data-vi>Không thấy nút đó? Mở Terminal, dán lệnh này rồi mở lại My WK:</span><span data-en>Don't see that button? Open Terminal, paste this command, then open My WK again:</span></p>
-      <div class="cmd"><code id="xattr">xattr -dr com.apple.quarantine "/Applications/My WK.app"</code><button type="button" class="copy" data-copy="xattr"><span data-vi>Chép</span><span data-en>Copy</span></button></div>
+
+
     </div></li>
     <li><span class="n">4</span><div>
       <h3><span data-vi>Kích hoạt bằng key</span><span data-en>Activate with a key</span></h3>
@@ -121,9 +121,9 @@ html[lang=en] [data-en]{display:revert}
       </div></div>
     </div></li>
     <li><span class="n">5</span><div>
-      <h3><span data-vi>Cài Claude Code</span><span data-en>Install Claude Code</span></h3>
-      <p><span data-vi>My WK chạy Claude qua Claude Code, dùng gói Claude Pro hoặc Max bạn đang có (không tính phí theo token). Chưa có thì My WK sẽ chỉ cách; hoặc chạy lệnh này trong Terminal rồi gõ <code>claude</code> một lần để đăng nhập:</span><span data-en>My WK runs Claude through Claude Code, on the Claude Pro or Max plan you already have (no per-token billing). If it's missing, My WK shows you how; or run this in Terminal, then type <code>claude</code> once to sign in:</span></p>
-      <div class="cmd"><code id="cc">curl -fsSL https://claude.ai/install.sh | bash</code><button type="button" class="copy" data-copy="cc"><span data-vi>Chép</span><span data-en>Copy</span></button></div>
+      <h3><span data-vi>Chọn trợ lý AI</span><span data-en>Choose an AI assistant</span></h3>
+      <p><span data-vi>Vào <b>Cài đặt → Trợ lý AI mặc định</b>. Cài và đăng nhập công cụ bạn muốn dùng, rồi bấm <b>Kiểm tra lại AI</b>. Nếu dùng AI khác, bạn có thể bỏ qua Claude Code.</span><span data-en>In Settings, select your default AI assistant. Install and sign in to your preferred tool, then check again. Claude Code is optional.</span></p>
+
     </div></li>
   </ol>
   <ol class="steps" data-on="win">
@@ -148,21 +148,21 @@ html[lang=en] [data-en]{display:revert}
       </div></div>
     </div></li>
     <li><span class="n">4</span><div>
-      <h3><span data-vi>Cài Git và Claude Code</span><span data-en>Install Git and Claude Code</span></h3>
-      <p><span data-vi>Claude Code trên Windows cần <a href="https://git-scm.com/downloads/win" rel="noopener">Git for Windows</a>. Cài Git xong, mở PowerShell, dán lệnh này rồi gõ <code>claude</code> một lần để đăng nhập gói Claude Pro hoặc Max:</span><span data-en>Claude Code on Windows needs <a href="https://git-scm.com/downloads/win" rel="noopener">Git for Windows</a>. With Git installed, open PowerShell, paste this, then type <code>claude</code> once to sign in with your Claude Pro or Max plan:</span></p>
-      <div class="cmd"><code id="ccw">irm https://claude.ai/install.ps1 | iex</code><button type="button" class="copy" data-copy="ccw"><span data-vi>Chép</span><span data-en>Copy</span></button></div>
+      <h3><span data-vi>Chọn trợ lý AI</span><span data-en>Choose an AI assistant</span></h3>
+      <p><span data-vi>Vào <b>Cài đặt → Trợ lý AI mặc định</b>. Cài và đăng nhập công cụ bạn muốn dùng, rồi bấm <b>Kiểm tra lại AI</b>. Nếu dùng AI khác, bạn có thể bỏ qua Claude Code.</span><span data-en>In Settings, select your default AI assistant. Install and sign in to your preferred tool, then check again. Claude Code is optional.</span></p>
+
     </div></li>
   </ol>
 
   <h2><span data-vi>Nên biết</span><span data-en>Good to know</span></h2>
   <div class="facts">
-    <div><b><span data-vi>Tự cập nhật</span><span data-en>Updates itself</span></b><p><span data-vi>Có bản mới thì thanh dưới của app hiện “Có bản mới”. Bấm là cài, chat đang chạy vẫn giữ nguyên. Mỗi bản đều được ký; app không cài bản sai chữ ký.</span><span data-en>When there's a new version, the app's status bar shows “New version”. Click it to install; running chats stay as they are. Every version is signed, and the app never installs one with the wrong signature.</span></p></div>
-    <div><b><span data-vi>Dữ liệu ở trên máy bạn</span><span data-en>Your data stays on your Mac</span></b><p><span data-vi>Cài đặt, tin nhắn và thư lưu trong máy. Gmail chỉ đọc, dùng mật khẩu ứng dụng được mã hoá.</span><span data-en>Settings, messages and mail are stored on your Mac. Gmail is read-only, with an encrypted app password.</span></p></div>
+    <div><b><span data-vi>Cập nhật trong app</span><span data-en>In-app updates</span></b><p><span data-vi>My WK chỉ báo khi số phiên bản tăng và kiểm tra chữ ký gói cập nhật trước khi cài. Nếu đã dùng bản 1.0.0 cũ, hãy tải lại từ trang này để nhận các thay đổi cùng số phiên bản.</span><span data-en>My WK only offers higher versions and verifies the update signature before installation. If you have an earlier build of 1.0.0, download it again here to get the changes.</span></p></div>
+    <div><b><span data-vi>Dữ liệu ở trên máy bạn</span><span data-en>Your data stays on your device</span></b><p><span data-vi>Cài đặt, tin nhắn và thư lưu trong máy. Bảng đang tắt tự đồng bộ Google Sheets. Gmail chỉ đọc, dùng mật khẩu ứng dụng được mã hoá.</span><span data-en>Settings, messages and mail are stored on your device. Automatic Google Sheets sync is disabled on the Board. Gmail is read-only, with an encrypted app password.</span></p></div>
     <div><b><span data-vi>Zalo tắt sẵn</span><span data-en>Zalo is off by default</span></b><p><span data-vi>Zalo nối theo cách không chính thức và có thể bị khoá tài khoản; app hỏi bạn đồng ý trước khi bật. My WK không bao giờ tự gửi tin.</span><span data-en>Zalo connects in an unofficial way and accounts may be locked; the app asks for your consent before turning it on. My WK never sends messages by itself.</span></p></div>
     <div><b><span data-vi>Tiếng Việt và tiếng Anh</span><span data-en>Vietnamese and English</span></b><p><span data-vi>Đổi ở Cài đặt → Ngôn ngữ.</span><span data-en>Switch in Settings → Language.</span></p></div>
   </div>
 
-  <footer><span data-vi>My WK dùng Claude của Anthropic qua Claude Code nhưng không phải sản phẩm của Anthropic.</span><span data-en>My WK uses Anthropic's Claude through Claude Code but isn't an Anthropic product.</span></footer>
+  <footer><span data-vi>My WK là ứng dụng độc lập. Các tính năng có thể khác nhau tùy trợ lý AI bạn chọn.</span><span data-en>My WK is an independent app. Available features vary by AI assistant.</span></footer>
 </div>
 <script>
 (function () {
@@ -177,28 +177,20 @@ html[lang=en] [data-en]{display:revert}
   }
   set(saved || (/^vi/i.test(navigator.language) ? 'vi' : 'en'))
   document.querySelectorAll('[data-set]').forEach(function (b) { b.onclick = function () { set(b.dataset.set) } })
-  document.querySelectorAll('[data-copy]').forEach(function (b) {
-    b.onclick = function () {
-      navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent).then(function () {
-        b.firstChild.textContent = 'Đã chép'; b.lastChild.textContent = 'Copied'
-        setTimeout(function () { b.firstChild.textContent = 'Chép'; b.lastChild.textContent = 'Copy' }, 1500)
-      })
-    }
-  })
   function os(o) {
     root.dataset.os = o
     document.querySelectorAll('[data-setos]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.setos === o)) })
   }
   os(/Windows/i.test(navigator.userAgent) ? 'win' : 'mac')
   document.querySelectorAll('[data-setos]').forEach(function (b) { b.onclick = function () { os(b.dataset.setos) } })
-  // the public version and its downloads (tai.json, written by CONG-BO-BAN-MOI.command)
+  var mac = document.getElementById('dl-mac'), win = document.getElementById('dl-win')
+  if (root.dataset.os === 'win') { win.parentNode.insertBefore(win, mac); mac.classList.add('alt') } else { win.classList.add('alt') }
+  // Keep working links even when the manifest is unavailable or cached.
   fetch('tai.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {} }).then(function (d) {
-    if (d.version) document.getElementById('ver').textContent = d.version
-    var mac = document.getElementById('dl-mac'), win = document.getElementById('dl-win')
-    if (d.mac) mac.href = d.mac
-    if (d.windows) { win.href = d.windows; win.hidden = false }
-    // the button for this computer comes first and stands out
-    if (root.dataset.os === 'win' && d.windows) { win.parentNode.insertBefore(win, mac); mac.classList.add('alt') } else { win.classList.add('alt') }
+    if (!d.mac || !d.windows || !d.version || d.version === document.getElementById('ver').textContent) return
+    document.getElementById('ver').textContent = d.version
+    mac.href = d.mac
+    win.href = d.windows
   }).catch(function () {})
 })()
 </script>
