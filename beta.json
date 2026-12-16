@@ -1,0 +1,11 @@
+{
+  "version": "0.5.33",
+  "notes": "• Bản đầu tiên app tự tải từ trang công khai thay vì iCloud.",
+  "pub_date": "2026-12-15T16:46:00.727Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRU3RiQm81eHF4N3VDcFdoZEN1aXhlUnljMys5Z053MnNhWENaQ0s5U3d1QjRIMHoyRWd6c0E0cVU1OFJIUHJINzRlRUxHMnowV3NzU3dZMU5vNTVKUnhEWm9pcEFVZ2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUzMTYwCWZpbGU6TXkgV0suYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zMwo4Z3J4bnRRbkFTaUdPRm9VeWEwSThnWFZVNVhuajFzekZxMzAxVWsvTUpEM2pqVmc2RFRJQURMd0RUSjdkV280VlNVNVZ0T0lrYlA3Rlg4SkI5NDlBdz09Cg==",
+      "url": "https://truongtran0307-rgb.github.io/my-wk-app/My-WK-0.5.33-darwin-aarch64-1d851d79.app.tar.gz"
+    }
+  }
+}

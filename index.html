@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My WK cho Mac</title>
-<meta name="description" content="My WK: Claude, tệp, email và tin nhắn của bạn trong một cửa sổ trên Mac.">
+<title>My WK</title>
+<meta name="description" content="My WK: Claude, tệp, email và tin nhắn của bạn trong một cửa sổ trên Mac và Windows.">
 <link rel="icon" href="icon.png">
 <style>
 :root{--bg:#101114;--pane:#17191d;--elev:#1e2024;--line:#ffffff18;--ink:#eeeeef;--ink2:#b9bcc3;--dim:#8a8e97;--acc:#7aa2ff;--ok:#3fb27f;--warn:#e0a030}
@@ -50,6 +50,15 @@ code,.cmd{font:13.5px ui-monospace,SFMono-Regular,Menlo,monospace}
 .facts b{display:block;margin-bottom:4px}
 .facts p{margin:0;color:var(--ink2);font-size:15px}
 footer{margin-top:64px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);padding-top:20px}
+.dls{display:flex;flex-wrap:wrap;gap:10px}
+.dl.alt{background:var(--elev);color:var(--ink);border:1px solid var(--line)}
+.dl.alt:hover{background:#2a2c31}
+.dl[hidden]{display:none}
+.os{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:0 0 18px}
+.os button{background:none;border:0;color:var(--dim);font:inherit;font-size:14px;padding:6px 14px;cursor:pointer}
+.os button[aria-pressed=true]{background:var(--elev);color:var(--ink)}
+.os button:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
+html[data-os=mac] [data-on=win],html[data-os=win] [data-on=mac]{display:none}
 [data-en]{display:none}
 html[lang=en] [data-vi]{display:none}
 html[lang=en] [data-en]{display:revert}
@@ -70,14 +79,21 @@ html[lang=en] [data-en]{display:revert}
 
   <section class="hero">
     <h1><span data-vi>Claude, tệp, email và tin nhắn trong một cửa sổ.</span><span data-en>Claude, your files, email and messages in one window.</span></h1>
-    <p class="lede"><span data-vi>My WK là app Mac để giao việc cho Claude ngay trong thư mục dự án của bạn: soạn tài liệu, đọc thư Gmail, gom việc từ Zalo, dựng luồng việc trên Bảng. Việc nào cần Claude làm là do bạn chọn.</span><span data-en>My WK is a Mac app for giving Claude work right inside your project folders: write documents, read Gmail, gather tasks from Zalo, lay out workflows on the Board. You choose what Claude works on.</span></p>
-    <a class="dl" href="My-WK-mac.dmg" download><span data-vi>Tải My WK cho Mac</span><span data-en>Download My WK for Mac</span></a>
-    <div class="meta"><span data-vi>Phiên bản</span><span data-en>Version</span> <span id="ver">—</span> · <span data-vi>Mac chip Apple (M1 trở lên)</span><span data-en>Mac with Apple silicon (M1 or later)</span></div>
+    <p class="lede"><span data-vi>My WK là app cho Mac và Windows để giao việc cho Claude ngay trong thư mục dự án của bạn: soạn tài liệu, đọc thư Gmail, gom việc từ Zalo, dựng luồng việc trên Bảng. Việc nào cần Claude làm là do bạn chọn.</span><span data-en>My WK is a Mac and Windows app for giving Claude work right inside your project folders: write documents, read Gmail, gather tasks from Zalo, lay out workflows on the Board. You choose what Claude works on.</span></p>
+    <div class="dls">
+      <a class="dl" id="dl-mac" href="My-WK-mac.dmg" download><span data-vi>Tải cho Mac</span><span data-en>Download for Mac</span></a>
+      <a class="dl" id="dl-win" href="#" download hidden><span data-vi>Tải cho Windows</span><span data-en>Download for Windows</span></a>
+    </div>
+    <div class="meta"><span data-vi>Phiên bản</span><span data-en>Version</span> <span id="ver">—</span> · <span data-vi>Mac chip Apple (M1 trở lên) hoặc Windows 10/11 64-bit</span><span data-en>Mac with Apple silicon (M1 or later) or 64-bit Windows 10/11</span></div>
   </section>
 
   <h2><span data-vi>Cài đặt</span><span data-en>Install</span></h2>
-  <p class="sub"><span data-vi>My WK chưa đăng ký với Apple, nên lần mở đầu tiên macOS sẽ chặn. Làm một lần theo các bước dưới là xong.</span><span data-en>My WK isn't registered with Apple yet, so macOS blocks it the first time. Do the steps below once and you're set.</span></p>
-  <ol class="steps">
+  <p class="sub"><span data-vi>My WK chưa đăng ký với Apple hay Microsoft, nên lần đầu máy sẽ cảnh báo. Làm một lần theo các bước dưới là xong.</span><span data-en>My WK isn't registered with Apple or Microsoft yet, so your computer warns you the first time. Do the steps below once and you're set.</span></p>
+  <div class="os" role="group" aria-label="OS">
+    <button type="button" data-setos="mac">Mac</button>
+    <button type="button" data-setos="win">Windows</button>
+  </div>
+  <ol class="steps" data-on="mac">
     <li><span class="n">1</span><div>
       <h3><span data-vi>Kéo vào Applications</span><span data-en>Drag it to Applications</span></h3>
       <p><span data-vi>Mở tệp My-WK-mac.dmg vừa tải, kéo biểu tượng My WK vào thư mục Applications.</span><span data-en>Open the My-WK-mac.dmg you downloaded and drag the My WK icon onto the Applications folder.</span></p>
@@ -102,6 +118,25 @@ html[lang=en] [data-en]{display:revert}
       <div class="cmd"><code id="cc">curl -fsSL https://claude.ai/install.sh | bash</code><button type="button" class="copy" data-copy="cc"><span data-vi>Chép</span><span data-en>Copy</span></button></div>
     </div></li>
   </ol>
+  <ol class="steps" data-on="win">
+    <li><span class="n">1</span><div>
+      <h3><span data-vi>Chạy tệp cài đặt</span><span data-en>Run the installer</span></h3>
+      <p><span data-vi>Mở tệp .exe vừa tải. Windows hiện “Windows đã bảo vệ PC của bạn” vì My WK chưa được ký bởi Microsoft: bấm <b>Thông tin bổ sung</b> rồi <b>Vẫn chạy</b>.</span><span data-en>Open the .exe you downloaded. Windows shows “Windows protected your PC” because My WK isn't signed with Microsoft yet: click <b>More info</b>, then <b>Run anyway</b>.</span></p>
+      <div class="panel" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div><div class="body">
+        <span data-vi>Windows đã bảo vệ PC của bạn</span><span data-en>Windows protected your PC</span>
+        <div class="row"><span>My WK</span><b class="btn"><span data-vi>Vẫn chạy</span><span data-en>Run anyway</span></b></div>
+      </div></div>
+    </div></li>
+    <li><span class="n">2</span><div>
+      <h3><span data-vi>Cài xong là mở</span><span data-en>It opens when done</span></h3>
+      <p><span data-vi>Bộ cài chỉ cài cho tài khoản của bạn, không cần quyền quản trị. Máy thiếu Microsoft Edge WebView2 thì bộ cài tự tải về. My WK có trong menu Start.</span><span data-en>The installer installs for your account only, no admin rights needed. If the PC lacks Microsoft Edge WebView2, the installer fetches it. My WK is in the Start menu.</span></p>
+    </div></li>
+    <li><span class="n">3</span><div>
+      <h3><span data-vi>Cài Git và Claude Code</span><span data-en>Install Git and Claude Code</span></h3>
+      <p><span data-vi>Claude Code trên Windows cần <a href="https://git-scm.com/downloads/win" rel="noopener">Git for Windows</a>. Cài Git xong, mở PowerShell, dán lệnh này rồi gõ <code>claude</code> một lần để đăng nhập gói Claude Pro hoặc Max:</span><span data-en>Claude Code on Windows needs <a href="https://git-scm.com/downloads/win" rel="noopener">Git for Windows</a>. With Git installed, open PowerShell, paste this, then type <code>claude</code> once to sign in with your Claude Pro or Max plan:</span></p>
+      <div class="cmd"><code id="ccw">irm https://claude.ai/install.ps1 | iex</code><button type="button" class="copy" data-copy="ccw"><span data-vi>Chép</span><span data-en>Copy</span></button></div>
+    </div></li>
+  </ol>
 
   <h2><span data-vi>Nên biết</span><span data-en>Good to know</span></h2>
   <div class="facts">
@@ -120,7 +155,7 @@ html[lang=en] [data-en]{display:revert}
   try { saved = localStorage.getItem('lang') } catch (e) {}
   function set(l) {
     root.lang = l
-    document.title = l === 'en' ? 'My WK for Mac' : 'My WK cho Mac'
+    document.title = l === 'en' ? 'My WK for Mac and Windows' : 'My WK cho Mac và Windows'
     document.querySelectorAll('[data-set]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.set === l)) })
     try { localStorage.setItem('lang', l) } catch (e) {}
   }
@@ -134,7 +169,21 @@ html[lang=en] [data-en]{display:revert}
       })
     }
   })
-  fetch('version.txt', { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : '' }).then(function (v) { if (v.trim()) document.getElementById('ver').textContent = v.trim() })
+  function os(o) {
+    root.dataset.os = o
+    document.querySelectorAll('[data-setos]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.setos === o)) })
+  }
+  os(/Windows/i.test(navigator.userAgent) ? 'win' : 'mac')
+  document.querySelectorAll('[data-setos]').forEach(function (b) { b.onclick = function () { os(b.dataset.setos) } })
+  // the public version and its downloads (tai.json, written by CONG-BO-BAN-MOI.command)
+  fetch('tai.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {} }).then(function (d) {
+    if (d.version) document.getElementById('ver').textContent = d.version
+    var mac = document.getElementById('dl-mac'), win = document.getElementById('dl-win')
+    if (d.mac) mac.href = d.mac
+    if (d.windows) { win.href = d.windows; win.hidden = false }
+    // the button for this computer comes first and stands out
+    if (root.dataset.os === 'win' && d.windows) { win.parentNode.insertBefore(win, mac); mac.classList.add('alt') } else { win.classList.add('alt') }
+  }).catch(function () {})
 })()
 </script>
 </body>
