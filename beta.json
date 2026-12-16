@@ -1,15 +1,15 @@
 {
-  "version": "1.0.1",
-  "notes": "My WK 1.0.1",
-  "pub_date": "2026-12-16T07:49:39.361Z",
+  "version": "1.0.2",
+  "notes": "My WK 1.0.2",
+  "pub_date": "2026-12-16T07:58:32.163Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRU3RiQm81eHF4N3ZOdU9GTG9wNi9wOG5qbmhoZkZzRHN4Mk9TamVVdVNVNTdWQlRodmMxOW1JUDFnRWlEK2ZwNC9hOGFia3JBM3NVaW5xTUIzTkltRmJNczA2Z0VhVWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA3MTM4CWZpbGU6TXkgV0suYXBwLnRhci5negl2ZXJzaW9uOjEuMC4xCjJnRloyZ3FlTDdnWFJkdk00UWhJQXhSNjJicENZbWRTclllSkRKNWUzZHBJRVo0MFhENHpjVTh6QlBtOUw2elBIS1FDVmNnUm9hUUtYc25SQlZVdUJ3PT0K",
-      "url": "https://truongtran0307-rgb.github.io/my-wk-app/My-WK-1.0.1-darwin-aarch64-3633addd.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRU3RiQm81eHF4N2ptakJ2cHJKUngzTU4wNWo1a3dTcDMxT3hqdzhRbXQrc3A1T013Nm9xME9yRTNORWJIL2d3dzFEMU9GcEpBT1BvVXQrNnpsc0ZmUjdyQUlGQkdOdWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA3NzM0CWZpbGU6TXkgV0suYXBwLnRhci5negl2ZXJzaW9uOjEuMC4yCnZUNTJmVUgyWmRXUkNiYXRaQUpYUzZJajQ0OElYdm55eVkzbGpOcTk0czBnYjZPY3pGVk0va0NRdzFjRGI1NGNtN3NYNmZTUEF5c3BsR29WSE5Ka0RRPT0K",
+      "url": "https://truongtran0307-rgb.github.io/my-wk-app/My-WK-1.0.2-darwin-aarch64-a62576c6.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRU3RiQm81eHF4N3RyQVA4MktLR0Voc25YdGFweWNVakE3RjVkdHNJNFNKaGliZXZpRm5ZM3RsVXVKb0xRS2cybjNCa2JkcXVDaGgwT1ArM2F1NGkwTVV0bGhoYlpuandVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA3Mzc5CWZpbGU6TXkgV0tfMS4wLjFfeDY0LXNldHVwLmV4ZQpLVDVyRHVPSnc5MmdWL29GTFRUaS8xYVh3SE1hSVNodGpmUUFhdmN1UUx0ZEdGeUZTdnlZN3VsM2NaME5ZQzYrbllyL0p4dlYzaWtXTGc5anVkRC9EZz09Cg==",
-      "url": "https://truongtran0307-rgb.github.io/my-wk-app/My-WK-1.0.1-windows-x86_64-babd6c45.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRU3RiQm81eHF4N2k2V2JhQWp1akltNTQzMlFXd2tnTVZ4ODZhVndDRGVTb29RYmdlMzZBWjZVbmRUR0QzWENnclByRmJYNHJZN29zem04WDlOTUZvS253ekd2NWZOZVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA3OTEyCWZpbGU6TXkgV0tfMS4wLjJfeDY0LXNldHVwLmV4ZQplUU1VQU9PNzB5bWplTGZMOVFLd1YxZDdhUDkxc2xYYlgrdGtUcXRWcktUekxrUWV0UGVtbHoyVURndFpiUXR4dURBTC9IU3VkSjdpa21Ga1dwc2xDdz09Cg==",
+      "url": "https://truongtran0307-rgb.github.io/my-wk-app/My-WK-1.0.2-windows-x86_64-448a0675.exe"
     }
   }
 }
